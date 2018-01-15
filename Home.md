@@ -7,7 +7,7 @@ This page is under construction and will give you a hint on how to use qkit.
 * Install NI-Visa 
 * Install the python packages `pyvisa` and `pyqtgraph`
 * Clone the git repo, e.g. to `C:\qkit\`
-* If necessary, adjust `qkit\core\userconfig.py` and create `config\local.py`
+* Create your `config\local.py` from the template and adjust the settings like `datadir` etc.
 * For your notebooks, create a folder like `C:\notebooks`
 
 ## Startup
