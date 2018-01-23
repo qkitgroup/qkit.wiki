@@ -17,7 +17,7 @@ In the following you find a list of the most essential functions a VNA driver ha
 * Type of the sweep, linear, log, etc:’sweep_type’
 * point by point or sweep by sweep averaging: 'avg_type'
 
-#Nonadjustable Functions
+# Nonadjustable Functions
 * get frequency Array: 'get_freqpoints'
 * get Data: 'get_tracedata'
 * Clear Averages:’avg_clear’
