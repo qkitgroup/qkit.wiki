@@ -1,3 +1,4 @@
+This guide provides instructions on how to install qkit, and fix some common configuration issues.
 # Quickstart
 (Optional, recommended) Create a virtual environment and enable it. Linux:
 ```bash
