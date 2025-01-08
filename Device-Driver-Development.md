@@ -12,7 +12,20 @@ class testinstrument(Instrument):
 ```
 It extends `Instrument` and must call its super-constructor.
 
-In order to add a property, write a function called something like `do_set_
+In order to add a property, write functions called something like `do_set_<paramname>` and `do_get_<paramname>` to create the device specific getter and setter implementations. By calling
+
+```python
+self.add_parameter('startfreq', type=float,
+            flags=Instrument.FLAG_GETSET,
+            minval=0, maxval=20e9,
+            units='Hz', tags=['sweep'])  
+```
+in the constructor, the parameter is added. This wraps your implementation as `set_<paramname>` and `get_<paramname>`, with some validation. Also, the values are available in your measurement file, when the device is used.
+
+Typically, a `get_all(self)` function is defined and called at the end of the constructor to load all values from the device.
+
+## Compatibility to measurement classes
+Measurement classes have implicit interfaces to their corresponding device drivers. It is thus recommended to copy a driver for an existing device and then modify it to fit the new device. 
 
 # Devices
 * VNA
